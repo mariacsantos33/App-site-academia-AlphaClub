@@ -1,0 +1,65 @@
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AlphaClub - Home</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inria+Sans:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/inicio.css">
+</head>
+<body>
+    <div class="conteiner-app">
+        <header>
+            <div class="logo"> <img src="assets/img/logo_app.png" alt="Logo AlphaClub"></div>
+            <nav>
+                <ul>
+                    <li><a href="#" class="ativo">Home</a></li>
+                    <li><a href="#">Treinos</a></li>
+                    <li><a href="#">Aulas</a></li>
+                    <li><a href="#">Planos</a></li>
+                    <li><a href="#">Perfil</a></li>
+                </ul>
+            </nav>
+        </header>
+        <main class="conteudo-principal">
+            <div class="lado-esquerdo">
+                <div class="texto-boas-vindas">
+                    <h1>Seja Bem-Vindo!</h1>
+                    <p>Pronto para o treino de hoje? Escolha o seu programa ou acesse sua conta abaixo.</p>
+                </div>
+                <div class="card-principal">
+                    <div class="secao-card">
+                        <h2>Explore Nossos Programas</h2>
+                        <button class="botao-principal">Cadastrar</button>
+                        <div class="icones-programas">
+                            <p>🏋️</p>
+                            <p>🏃</p>
+                            <p>⏱️</p>
+                            <p>🧘</p>
+                        </div>
+                    </div>
+                    <div class="divider"></div>
+                    <div class="secao-card">
+                        <h2>Sua Jornada Começa Aqui</h2>
+                        <form class="formulario-login" onsubmit="event.preventDefault();">
+                            <div class="grupo-input">
+                                <label for="usuario">Usuário:</label>
+                                <input type="text" id="usuario" placeholder="Login ou ID" required>
+                            </div>
+                            <div class="grupo-input">
+                                <label for="senha">Senha:</label>
+                                <input type="password" id="senha" placeholder="Sua senha" required>
+                            </div>
+                            <button type="submit" class="botao-login">Entrar</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            <div class="lado-direito">
+                <div class="imagem-fundo"></div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
